@@ -4,7 +4,7 @@ import random
 import threading
 import time
 
-from mock import patch
+from unittest.mock import patch
 from pyfakefs import fake_filesystem_unittest
 
 from hg_agent_forwarder.forwarder import MetricForwarder

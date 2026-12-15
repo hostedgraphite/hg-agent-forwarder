@@ -4,16 +4,14 @@
 from setuptools import setup, find_packages
 
 requirements = [
-    'jsonschema<=3.2.0',
-    'requests<=2.27.1',
-    'supervisor<=4.2.4',
-    'PyYAML<=6.0.1',
-    'multitail2 @ git+ssh://git@github.com/metricfire/python-multitail2.git@master',
+    'requests<=2.34.2',
+    'PyYAML<=6.0.3',
+    'multitail2 @ git+ssh://git@github.com/metricfire/python-multitail2.git@v3.0.0',
 ]
 
 setup(
     name='hg-agent-forwarder',
-    version='2.0.0',
+    version='3.0.0',
     description='Metric forwarder script for the Hosted Graphite agent.',
     long_description='Metric forwarder script for the Hosted Graphite agent.',
     author='Metricfire',
@@ -21,7 +19,7 @@ setup(
     url='https://github.com/metricfire/hg-agent-forwarder',
     packages=find_packages(),
     install_requires=requirements,
-    test_suite='tests',
+    python_requires='>=3.12',
     include_package_data=True,
     zip_safe=False,
     keywords='hg-agent-forwarder',

@@ -1,7 +1,7 @@
 import random
 import time
 
-from mock import Mock
+from unittest.mock import Mock
 
 API_KEY = "12345678-5555-2222-aaaa-661ff1afb5c1"
 
