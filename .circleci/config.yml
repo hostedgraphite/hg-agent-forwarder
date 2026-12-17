@@ -1,8 +1,8 @@
-version: 2
+version: 2.1
 jobs:
   build:
     docker:
-      - image: hostedgraphite/pythonbuild:focal_build3
+      - image: hostedgraphite/pythonbuild:noble_build312
     environment:
       CIRCLE_ARTIFACTS: /tmp/artifacts
     steps:
